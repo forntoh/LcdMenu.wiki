@@ -7,6 +7,6 @@ This example will show you how to get started with submenus
 
 ### Circuit
 
-![Circuit](examples/circuit.png)
+![Circuit](https://github.com/forntoh/LcdMenu/blob/master/examples/circuit.png)
 
 ### Code
