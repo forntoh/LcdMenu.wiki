@@ -1,5 +1,7 @@
 This example will show you how to get started with submenus
 
+![Menu](https://i.imgur.com/8jALlOH.gif)
+
 ### Requirements
 
 - Keypad 4x4
