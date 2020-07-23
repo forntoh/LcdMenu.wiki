@@ -2,6 +2,8 @@ This is a basic example, it will show you how to use callback functions in the L
 
 Callbacks can be used with menu items of type `ItemCommand` or `ItemToggle`
 
+![Callback](https://i.imgur.com/1CUPScl.gif)
+
 ### Requirements
 - 4x4 Keypad
 - LcdDisplay
