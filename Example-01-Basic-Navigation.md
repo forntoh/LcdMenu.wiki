@@ -1,5 +1,7 @@
 This is a basic example, it will show you how to get started with the LcdMenu library
 
+![Basic](https://i.imgur.com/nViET8b.gif)
+
 ### Requirements
 - 4x4 Keypad
 - LcdDisplay
