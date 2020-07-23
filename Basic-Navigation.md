@@ -1,6 +1,12 @@
-### Basic Navigation
-
 This is a basic example, it will show you how to get started with the LcdMenu library
+
+### Requirements
+- 4x4 Keypad
+- LcdDisplay
+
+### Circuit
+
+### Code
 
 ```c++
 #include <Keypad.h>
