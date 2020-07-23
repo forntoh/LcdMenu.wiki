@@ -7,6 +7,8 @@ This example will show you how to get started with submenus
 
 ### Code
 
+Go to [.../examples/SubMenu/SubMenu.ino](https://github.com/forntoh/LcdMenu/tree/master/examples/SubMenu/SubMenu.ino)
+
 ```cpp
 #include <Keypad.h>
 #include <LcdMenu.h>
