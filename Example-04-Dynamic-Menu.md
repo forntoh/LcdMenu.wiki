@@ -1,5 +1,7 @@
 This example will show you how to dynamically create sub menu's during runtime using the LcdMenu library.
 
+![Dynamic](https://i.imgur.com/7eqko4N.gif)
+
 ### Requirements
 - 4x4 Keypad
 - LcdDisplay
