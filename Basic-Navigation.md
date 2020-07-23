@@ -6,6 +6,8 @@ This is a basic example, it will show you how to get started with the LcdMenu li
 
 ### Circuit
 
+![Circuit](https://github.com/forntoh/LcdMenu/blob/master/examples/circuit.png)
+
 ### Code
 
 ```c++
