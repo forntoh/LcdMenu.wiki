@@ -10,7 +10,7 @@ This is a basic example, it will show you how to get started with the LcdMenu li
 
 ### Code
 
-```c++
+```cpp
 #include <Keypad.h>
 #include <LcdMenu.h>
 
