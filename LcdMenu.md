@@ -13,8 +13,8 @@ Display navigable menu items on your LCD display with Arduino
 Follow this guide to install the library https://www.arduino.cc/en/guide/libraries
 
 ## Examples
-- See [Basic-Navigation](Example-01-Basic-Navigation)
-- See [Sub Menus](Example-02-Sub-Menu)
-- See [Callbacks](Example-03-Callback)
-- See [Dynamic Menu](Example-04-Dynamic-Menu)
-- See [Menu Notifications](Example-05-Menu-Notifications)
+- [Basic-Navigation](Example-01-Basic-Navigation)
+- [Sub Menus](Example-02-Sub-Menu)
+- [Callbacks](Example-03-Callback)
+- [Dynamic Menu](Example-04-Dynamic-Menu)
+- [Menu Notifications](Example-05-Menu-Notifications)
