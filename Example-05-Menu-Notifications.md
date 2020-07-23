@@ -4,6 +4,8 @@ After the specified time, the notification message disappears.
 
 In this example When the **#** key is pressed, the notification displays for two (2) seconds.
 
+![Notice](https://i.imgur.com/aXuQohA.gif)
+
 ### Requirements
 - 4x4 Keypad
 - LcdDisplay
