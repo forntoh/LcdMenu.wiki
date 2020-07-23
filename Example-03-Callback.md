@@ -1,4 +1,6 @@
-This is a basic example, it will show you how to get started with the LcdMenu library
+This is a basic example, it will show you how to use callback functions in the LcdMenu library.
+
+Callbacks can be used with menu items of type `ItemCommand` or `ItemToggle`
 
 ### Requirements
 - 4x4 Keypad
