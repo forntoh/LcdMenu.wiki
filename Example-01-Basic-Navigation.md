@@ -6,6 +6,8 @@ This is a basic example, it will show you how to get started with the LcdMenu li
 
 ### Code
 
+Go to [.../examples/DynamicMenu/DynamicMenu.ino](https://github.com/forntoh/LcdMenu/tree/master/examples/DynamicMenu/DynamicMenu.ino)
+
 ```cpp
 #include <Keypad.h>
 #include <LcdMenu.h>
