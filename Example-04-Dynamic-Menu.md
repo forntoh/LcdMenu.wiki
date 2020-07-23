@@ -1,13 +1,11 @@
-This is a basic example, it will show you how to use callback functions in the LcdMenu library.
-
-Callbacks can be used with menu items of type `ItemCommand` or `ItemToggle`
+This example will show you how to dynamically create sub menu's during runtime using the LcdMenu library.
 
 ### Requirements
 - 4x4 Keypad
 - LcdDisplay
 
 ### Usage
-Building from a list of string
+Building a menu from a list of text
 
 ```cpp
 // List
