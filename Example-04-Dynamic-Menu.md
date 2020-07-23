@@ -23,8 +23,9 @@ for (uint8_t i = 0; i < 4; i++) {
     myItems[i] = ItemSubMenu(names[i], menu.buildSubMenu(wifiParamsMenu, 2));
 }
 
-// Set the submenu, precise the position on the display and the items to use
-// use the buildSubMenu function to generate a submenu following LcdMenu's style
+/** Set the submenu, (precise the position on the display and the items to use).
+ *  Use the buildSubMenu function to generate a submenu following LcdMenu's style
+ */
 menu.setSubMenu(1, menu.buildSubMenu(myItems, 4));
 ```
 
