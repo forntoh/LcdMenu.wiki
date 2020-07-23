@@ -54,9 +54,7 @@ MenuItem* buildSubMenu(MenuItem* items, uint8_t size);
 
 ### Complete Code
 
-```cpp
-
-```
+Go to [.../examples/DynamicMenu/DynamicMenu.ino](https://github.com/forntoh/LcdMenu/tree/master/examples/DynamicMenu/DynamicMenu.ino)
 
 ### Circuit
 
